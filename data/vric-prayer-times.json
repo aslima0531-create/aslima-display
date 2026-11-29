@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "prayerDate": "2026-11-28",
+  "prayerDate": "2026-11-29",
   "timezone": "America/Chicago",
-  "fetchedAt": "2026-11-28T22:08:13Z",
-  "generatedAt": "2026-11-28T22:08:13Z",
+  "fetchedAt": "2026-11-29T19:08:52Z",
+  "generatedAt": "2026-11-29T19:08:52Z",
   "source": {
     "id": "vric",
     "label": "Valley Ranch Islamic Center",
@@ -12,11 +12,11 @@
     "route": "Rendered official page"
   },
   "adhan": {
-    "Fajr": "05:58",
-    "Sunrise": "07:10",
+    "Fajr": "05:59",
+    "Sunrise": "07:11",
     "Dhuhr": "12:16",
     "Asr": "15:03",
-    "Maghrib": "17:22",
+    "Maghrib": "17:21",
     "Isha": "18:34"
   },
   "iqamah": {
@@ -47,18 +47,18 @@
   ],
   "jumuahMeta": {
     "status": "verified",
-    "fetchedAt": "2026-11-28T22:08:13Z",
-    "checkedAt": "2026-11-28T22:08:13Z",
+    "fetchedAt": "2026-11-29T19:08:52Z",
+    "checkedAt": "2026-11-29T19:08:52Z",
     "source": "VRIC rendered official page"
   },
   "scheduleMeta": {
     "status": "verified",
-    "prayerDate": "2026-11-28",
-    "fetchedAt": "2026-11-28T22:08:13Z",
+    "prayerDate": "2026-11-29",
+    "fetchedAt": "2026-11-29T19:08:52Z",
     "source": "VRIC"
   },
   "validation": {
     "valid": true,
-    "validatedAt": "2026-11-28T22:08:13Z"
+    "validatedAt": "2026-11-29T19:08:52Z"
   }
 }
